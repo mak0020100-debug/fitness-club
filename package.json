@@ -1,0 +1,9 @@
+{
+  "name": "shaheen-bagh-fitness-club-node-sqlite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local gym website and admin management demo using Node.js built-in SQLite",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
